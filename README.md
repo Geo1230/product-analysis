@@ -1,3 +1,5 @@
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 # Product Analysis
 
 > I'm a designer who started vibe coding. I loved the process — until my product started to mature and I got lost.
