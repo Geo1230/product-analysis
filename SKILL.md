@@ -17,16 +17,21 @@ The ONLY exception: if the user explicitly provides stage context in their reque
 
 ## Cross-Platform Compatibility
 
-This skill works with any AI coding agent. The calibration questions use whichever interaction method your agent supports:
+This skill works with any AI coding agent. The calibration questions adapt to the agent's capabilities:
+
+### Questioning strategy (in priority order)
+
+1. **Try `AskUserQuestion` tool first** (Claude Code native UI). Ask all 3 questions in one call.
+2. **If `AskUserQuestion` is unavailable or declined by the user**: switch to **one-question-at-a-time chat mode**. Ask Question 1, wait for the user's reply, then ask Question 2, wait, then Question 3. Do NOT dump all 3 questions in a single message.
+3. **If the user provides a freeform answer instead of picking A/B/C/D**: that's fine — interpret their intent and map it to the closest option internally. Don't force them to re-answer in letter format.
 
 | Agent | How questions are asked |
 |-------|----------------------|
-| **Claude Code** | `AskUserQuestion` tool (multi-select UI) |
-| **Cursor / Windsurf / Trae** | Print the questions as numbered options in chat, user replies with letters (e.g., "A, C, B") |
-| **GitHub Copilot / Codex** | Same — print as chat, user types answers |
-| **Any other agent** | Same — text-based Q&A fallback |
+| **Claude Code** | `AskUserQuestion` tool → if declined, one-at-a-time chat |
+| **Cursor / Windsurf / Trae** | One-at-a-time chat (no `AskUserQuestion` available) |
+| **GitHub Copilot / Codex** | One-at-a-time chat |
 
-**Rule**: If the `AskUserQuestion` tool is available, use it. If not, print the questions as formatted text and ask the user to reply with their choices. Never fail because a specific tool isn't available.
+**Rule**: Never dump all 3 questions in a single message when in chat mode. One question per message, wait for reply, then next. This keeps it conversational, not overwhelming.
 
 ---
 
