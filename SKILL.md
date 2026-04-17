@@ -94,15 +94,23 @@ The same "product analysis" means completely different things at different stage
 
 ### How To Ask
 
+**Language rule**: Present all questions in the **same language the user is using**. If the user writes in Chinese, ask in Chinese. If in English, ask in English. If mixed, match the dominant language. Do NOT default to English — match the user.
+
 The questions MUST use everyday language — no jargon like "MVP", "retention", "technical debt", "north star metric". Imagine explaining this to a smart friend who has never worked in tech.
 
 Use whichever questioning method your agent supports (see Cross-Platform Compatibility above).
 
 ### The 3 Questions
 
+Below are the question structures. The English text is the **reference meaning** — you MUST translate/adapt to the user's language naturally, not copy-paste the English.
+
 **Question 1 — Where is the project right now?**
 
+Intent: determine project maturity. 4 options from "just an idea" to "has real users".
+
 ```
+Reference (adapt to user's language):
+
 "Your project right now — which sounds closest?"
 
 A. Still mostly in my head — I have a direction but haven't built much yet
@@ -113,7 +121,11 @@ D. People are actually using it — some might even pay for it
 
 **Question 2 — What's bugging you the most?**
 
+Intent: identify the primary pain point. 4 options from "unclear positioning" to "growing complexity".
+
 ```
+Reference (adapt to user's language):
+
 "What's the thing that's bothering you most right now?"
 
 A. I can't clearly explain who this is for or why they'd care
@@ -124,7 +136,11 @@ D. The project keeps getting bigger and messier — I'm scared to add more
 
 **Question 3 — What do you want to walk away with?**
 
+Intent: determine desired output focus. 4 options from "validate direction" to "cut scope".
+
 ```
+Reference (adapt to user's language):
+
 "After this analysis, what would be most useful to you?"
 
 A. Help me figure out if this idea is worth pursuing, and for whom
@@ -293,6 +309,10 @@ All documents get thorough treatment. This is what the skill was originally buil
 ---
 
 ## Writing Rules (All Stages)
+
+### Language Rule
+
+**All output — questions, analysis documents, summaries, backlog, handoff — MUST be in the same language the user is using.** If the user writes in Chinese, write everything in Chinese. If in English, write in English. If mixed, match the dominant language. The book citations (author names + book titles) stay in their original English, but the "so we" explanation is in the user's language.
 
 ### Citation Format — "Author says, so we"
 
