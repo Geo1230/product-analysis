@@ -145,6 +145,12 @@ git clone https://github.com/holazhang/product-analysis.git ~/.claude/skills/pro
 
 Or just copy `SKILL.md` to `~/.claude/skills/product-analysis/SKILL.md`.
 
+### Update
+
+```bash
+cd ~/.claude/skills/product-analysis && git pull
+```
+
 ### Cross-Platform
 
 This skill is a single `SKILL.md` file with no dependencies. No tool-specific APIs are hardcoded — it automatically adapts to whatever questioning mechanism your agent supports.

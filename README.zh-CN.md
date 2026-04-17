@@ -145,6 +145,12 @@ git clone https://github.com/Geo1230/product-analysis.git ~/.claude/skills/produ
 
 或者直接把 `SKILL.md` 复制到 `~/.claude/skills/product-analysis/SKILL.md`。
 
+### 更新
+
+```bash
+cd ~/.claude/skills/product-analysis && git pull
+```
+
 ### 跨平台
 
 这个 skill 是一个 `SKILL.md` 文件，零依赖。没有硬编码任何工具特定的 API——它会自动适配你的 agent 支持的提问方式。
